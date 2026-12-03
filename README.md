@@ -5,7 +5,7 @@
 ---
 
 <p align="center">
-  <a href="https://porfolio.zm-app.com/" target="_blank">
+  <a href="https://duggan.is-a.dev" target="_blank">
     <img src="https://img.shields.io/badge/🌐%20Portafolio-Visitar-blueviolet?style=for-the-badge">
   </a>
 </p>
